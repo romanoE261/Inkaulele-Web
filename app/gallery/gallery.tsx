@@ -1,6 +1,7 @@
 'use client';
 import React, { useState } from 'react';
 import Image from 'next/image';
+const IMAGE_DIMENSIONS = { width: 1200, height: 800 };
 const Gallery = () => {
   const [selectedImage, setSelectedImage] = useState<string | null>(null);
 
@@ -16,14 +17,17 @@ const Gallery = () => {
     <div className="p-8 rounded-lg bg-white flex flex-col items-center">
       <h2 className="text-4xl text-gray-800 font-bold mb-4 text-center">Gallery</h2>
       <p className="mt-4 text-gray-700 text-center">
-        Each image tells a story of our community history and the beauty of our way of life. We invite you to immerse yourself in the visual journey of Inkaulele Sidan Cultural Village.
+        Each image tells a story of our community history and the beauty of our way of life. We invite you to immerse yourself in the visual journey of Emanyatta Nalepo Cultural Village.
       </p>
       <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4 mt-8">
-        {['/img 1.jpg', '/img 2.jpg', '/img 3.jpg', '/img 4.jpg', '/img 5.jpg', '/img 6.jpg'].map((image, index) => (
+        {['/m2.jpg', '/m3.jpg', '/m4.jpg', '/m5.jpg', '/m6.jpg', '/m7.jpg'].map((image, index) => (
           <Image
             key={index}
             src={image}
             alt={`Cultural Event ${index + 1}`}
+            width={IMAGE_DIMENSIONS.width}
+            height={IMAGE_DIMENSIONS.height}
+            sizes="(max-width: 768px) 100vw, 33vw"
             className="w-full h-auto rounded-lg shadow-md cursor-pointer"
             onClick={() => openModal(image)}
           />
@@ -40,6 +44,8 @@ const Gallery = () => {
             <Image
               src={selectedImage}
               alt="Selected"
+              width={IMAGE_DIMENSIONS.width}
+              height={IMAGE_DIMENSIONS.height}
               className="max-w-full max-h-screen rounded-lg"
             />
             <button

@@ -12,7 +12,7 @@ const services = () => {
     <div className="p-8 rounded-lg bg-white flex flex-col items-center">
       <h2 className="text-4xl text-red-700 font-bold mb-4 text-center">Our Services</h2>
       <p className="text-red-600 text-center">
-        At Inkaulele Sidan Cultural Village, we offer a range of services that celebrate and promote our rich cultural heritage. From guided tours to traditional craft workshops, we invite you to experience the essence of our community.
+        At Emanyatta Nalepo Cultural Village, we offer a range of services that celebrate and promote our rich cultural heritage. From guided tours to traditional craft workshops, we invite you to experience the essence of our community.
       </p>
       <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 lg:grid-cols-4 gap-6 mt-8">
         {serviceList.map((service, index) => (

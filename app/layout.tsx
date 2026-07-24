@@ -29,7 +29,7 @@ export default function RootLayout({
       >
         <div className="container mx-auto px-4">
           <header className="py-4">
-            <h1 className="text-3xl font-bold">Inkaulele Sidan Tours & Cultural Villages</h1>
+            <h1 className="text-3xl font-bold"> Emanyatta Nalepo Cultural Villages</h1>
           </header>
           <main>{children}</main>
         
