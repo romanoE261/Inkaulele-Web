@@ -29,7 +29,7 @@ const contact = () => {
           width="600"
           height="450"
           style={{ border: 0 }}
-          allowFullScreen=""
+          allowFullScreen
           loading="lazy"
           referrerPolicy="strict-origin-when-cross-origin"
           className="w-full h-[300px] sm:h-[400px]"
